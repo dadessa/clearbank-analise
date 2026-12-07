@@ -1,0 +1,28 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-01-05,CLI101,credito,4200.00,Salário janeiro,salario
+2,2026-01-08,CLI101,debito,850.00,Aluguel,conta
+3,2026-01-12,CLI102,debito,245.75,Supermercado,compra
+4,2026-01-18,CLI103,credito,12500.00,Transferência recebida,transferencia
+5,2026-01-23,CLI102,credito,3100.00,Salário janeiro,salario
+6,2026-01-28,CLI103,debito,120.50,Internet,conta
+7,2026-02-04,CLI101,credito,4200.00,Salário fevereiro,salario
+8,2026-02-08,CLI102,debito,380.25,Compras,compra
+9,2026-02-14,CLI103,debito,18000.00,Transferência enviada,transferencia
+10,2026-02-18,CLI102,credito,10000.00,Transferência no limite,transferencia
+11,2026-02-22,CLI101,debito,650.00,Curso,educacao
+12,2026-02-27,CLI103,credito,950.00,Reembolso,reembolso
+13,2026-03-03,CLI101,credito,4200.00,Salário março,salario
+14,2026-03-06,CLI101,debito,850.00,Aluguel,conta
+15,2026-03-12,CLI102,debito,199.90,Compras,compra
+16,2026-03-17,CLI103,credito,3200.00,Pagamento recebido,servico
+17,2026-03-23,CLI102,debito,78.40,Farmácia,saude
+18,2026-03-29,CLI103,debito,250.00,Transporte,transporte
+,2026-01-15,CLI101,debito,50.00,ID ausente,compra
+ABC,2026-02-03,CLI102,credito,400.00,ID inválido,transferencia
+21,2026-02-07,,debito,100.00,Cliente ausente,compra
+22,2026-02-30,CLI103,debito,99.00,Data impossível,compra
+23,2026-03-02,CLI101,pix,100.00,Tipo inválido,transferencia
+24,2026-03-04,CLI102,credito,abc,Valor inválido,salario
+25,2026-03-05,CLI103,debito,0.00,Valor zero,compra
+26,2026-03-06,CLI103,debito,-25.00,Valor negativo,compra
+1,2026-01-05,CLI101,credito,4200.00,Salário janeiro,salario
