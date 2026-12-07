@@ -12,29 +12,29 @@
   "resumo_mensal": {
     "2026-01": {
       "quantidade": 6,
-      "total_credito": 19800,
+      "total_credito": 19800.0,
       "total_debito": 1216.25,
       "saldo": 18583.75,
       "media": 3502.71,
-      "maior_valor": 12500,
+      "maior_valor": 12500.0,
       "menor_valor": 120.5
     },
     "2026-02": {
       "quantidade": 6,
-      "total_credito": 15150,
+      "total_credito": 15150.0,
       "total_debito": 19030.25,
       "saldo": -3880.25,
       "media": 5696.71,
-      "maior_valor": 18000,
+      "maior_valor": 18000.0,
       "menor_valor": 380.25
     },
     "2026-03": {
       "quantidade": 6,
-      "total_credito": 7400,
+      "total_credito": 7400.0,
       "total_debito": 1378.3,
       "saldo": 6021.7,
       "media": 1463.05,
-      "maior_valor": 4200,
+      "maior_valor": 4200.0,
       "menor_valor": 78.4
     }
   },
@@ -43,13 +43,13 @@
       "id": 4,
       "cliente_id": "CLI103",
       "data": "2026-01-18",
-      "valor": 12500
+      "valor": 12500.0
     },
     {
       "id": 9,
       "cliente_id": "CLI103",
       "data": "2026-02-14",
-      "valor": 18000
+      "valor": 18000.0
     }
   ]
 }
